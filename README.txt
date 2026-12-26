@@ -1,7 +1,7 @@
 Cara pakai (GitHub Pages atau hosting statis mana pun)
 
 1. Ganti tulisan dalam kurung siku di semua file:
-   [EMAIL KAMU], [NAMA KAMU], [TANGGAL]
+   rutaf.business@gmail.com, Raki Faturahman, 26 Desember 2026
 2. Upload semua file ini (index.html, terms.html, privacy.html, callback.html, style.css)
    ke root website atau repo GitHub Pages.
 3. Pastikan halaman ini bisa dibuka publik, misalnya:
